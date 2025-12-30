@@ -11,8 +11,8 @@ endif()
 # copy_src_file_to_dest_dir(main.cpp ..)
 # copy_srcDirFiles_to_dest_dir(../sdl_demo ../bin *.txt)
 
-copy_srcDirFiles_to_dest_dir(${CMAKE_SOURCE_DIR}/ffmpeg/bin ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} *.dll)
-copy_srcDirFiles_to_dest_dir(${CMAKE_SOURCE_DIR}/sdl3/lib ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} *.dll)
+copy_srcDirFiles_to_dest_dir(${CMAKE_SOURCE_DIR}/ffmpeg/bin ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} *.dll FALSE)
+copy_srcDirFiles_to_dest_dir(${CMAKE_SOURCE_DIR}/sdl3/lib ${CMAKE_RUNTIME_OUTPUT_DIRECTORY} *.dll FALSE)
 
 add_executable (sdl_demo "main.cpp" )
 
